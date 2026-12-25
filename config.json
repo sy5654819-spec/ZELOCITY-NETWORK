@@ -1,10 +1,10 @@
 {
-  "serverName": "Fill server name here",
-  "serverIp": "example.com",
-  "bedrockPort": 19132,
+  "serverName": "ZELOCITY SMP",
+  "serverIp": "play.zelocitysmp.fun",
+  "bedrockPort": 20019,
   "bedrockPlayersCanJoin": true, 
-  "discordLink": "https://discord.gg/S763GafZPR",
-  "logoPath": "logo.jpg",
+  "discordLink": "https://discord.gg/kq7ZtV3GtY",
+  "logoPath": "Zelocity_SMP_Crowned_Voxel_Emblem.png",
   "defaultColour": "red",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
