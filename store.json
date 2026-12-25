@@ -169,7 +169,7 @@
   "ranks": [
     {
       "name": "VIP",
-      "price": { "INR": 39, "USD": 0.42, "BD" 52.45 },
+      "price": { "INR": 39, "USD": 0.42, "BD" 52.45},
       "colour": "green",
       "tagline": "A perfect first step to support the server.",
       "perks": [
