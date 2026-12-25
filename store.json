@@ -49,35 +49,46 @@
       "buttonText": "Buy coins",
       "cards": [
         {
-          "name": "1,000 coins",
-          "amount": "1K",
+          "name": "100 coins",
+          "amount": "100",
           "image": "assets/coin.png",
-          "price": { "INR": 99, "USD": 0.99 },
+          "price": { "INR": 50, "USD": 0.54 },
           "colour": "gold",
           "tagline": "A small top-up for everyday shopping.",
-          "perks": ["1,000 in-game coins", "Added to your balance instantly"],
+          "perks": ["100 in-game coins", "Added to your balance instantly by discord"],
           "featured": false,
           "badge": ""
         },
         {
-          "name": "5,000 coins",
-          "amount": "5K",
+          "name":  "220 coins",
+          "amount": "220",
           "image": "assets/coin.png",
-          "price": { "INR": 399, "USD": 4.99 },
+          "price": { "INR": 100, "USD": 1.08 },
           "colour": "#eab308",
           "tagline": "Most popular pack with bonus coins.",
-          "perks": ["5,000 in-game coins", "+500 bonus coins"],
+          "perks": ["220 in-game coins", "Added to your balance instantly by discord"],
           "featured": true,
           "badge": "Popular"
         },
         {
-          "name": "12,000 coins",
-          "amount": "12K",
+          "name": "350 coins",
+          "amount": "350",
           "image": "assets/coin.png",
-          "price": { "INR": 799, "USD": 9.99 },
+          "price": { "INR": 150, "USD": 1.62 },
           "colour": "orange",
           "tagline": "Best value for regular players.",
-          "perks": ["12,000 in-game coins", "+2,000 bonus coins"],
+          "perks": ["350 in-game coins", "Added to your balance instantly by discord"],
+          "featured": false,
+          "badge": "Best value"
+        }
+        {
+          "name": "499 coins",
+          "amount": "499",
+          "image": "assets/coin.png",
+          "price": { "INR": 199, "USD": 2.14 },
+          "colour": "orange",
+          "tagline": "Best value for regular players.",
+          "perks": ["499 in-game coins", "Added to your balance instantly by discord"],
           "featured": false,
           "badge": "Best value"
         }
