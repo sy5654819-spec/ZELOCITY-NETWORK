@@ -55,7 +55,7 @@
           "price": { "INR": 50, "USD": 0.54 },
           "colour": "gold",
           "tagline": "A small top-up for everyday shopping.",
-          "perks": ["100 in-game coins", "Added to your balance instantly by discord"],
+          "perks": ["100 in-game coins","Added to your balance instantly by discord"],
           "featured": false,
           "badge": ""
         },
@@ -66,7 +66,7 @@
           "price": { "INR": 100, "USD": 1.08 },
           "colour": "#eab308",
           "tagline": "Most popular pack with bonus coins.",
-          "perks": ["220 in-game coins", "Added to your balance instantly by discord"],
+          "perks": ["220 in-game coins","Added to your balance instantly by discord"],
           "featured": true,
           "badge": "Popular"
         },
@@ -77,7 +77,7 @@
           "price": { "INR": 150, "USD": 1.62 },
           "colour": "orange",
           "tagline": "Best value for regular players.",
-          "perks": ["350 in-game coins", "Added to your balance instantly by discord"],
+          "perks": ["350 in-game coins","Added to your balance instantly by discord"],
           "featured": false,
           "badge": "Best value"
         }
@@ -88,7 +88,7 @@
           "price": { "INR": 199, "USD": 2.14 },
           "colour": "orange",
           "tagline": "Best value for regular players.",
-          "perks": ["499 in-game coins", "Added to your balance instantly by discord"],
+          "perks": ["499 in-game coins","Added to your balance instantly by discord"],
           "featured": false,
           "badge": "Best value"
         }
