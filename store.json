@@ -167,25 +167,18 @@
   "_ranksHelp": "Ranks are text only - no artwork is shown on rank cards or the rank detail page. Copy a rank block { ... } to add another rank and delete a block to remove one. 'colour' can be a name (red, blue, green, teal, gold, ...) or any hex value such as #22c55e. 'price' can be per currency, one plain number in the base currency, or ready-made text like \"$4.99\". 'featured': true makes it the most popular rank. 'orderLink' is optional - leave it empty to use redirect.defaultOrderLink, then your Discord link.",
 
   "ranks": [
-{
-  "name": "NINJA+",
-  "price": {
-    "INR": 119,
-    "USD": 1.28,
-    "BD": 160.04
-  },
-  "colour": "red",
-  "tagline": "The full package for serious players.",
-  "perks": [
-    "Access to /enderchest",
-    "Access to 8 sethome",
-    "Access to /feed",
-    "Access to /pv 9",
-    "Access to /anvil"
-  ],
-  "featured": false,
-  "badge": ""
-},"
+    {
+      "name": "VIP",
+      "price": { "INR": 39, "USD": 0.42, "BD": 52.45 },
+      "colour": "gold",
+      "tagline": "A perfect first step to support the server.",
+      "perks": [
+        "2 extra /home slots",
+        "/enderchest command",
+        "Access to /pv 2",
+      ],
+      "featured": false,
+      "badge": ""
     },
     {
       "name": "LEGEND",
