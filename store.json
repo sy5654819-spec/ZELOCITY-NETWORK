@@ -169,62 +169,112 @@
   "ranks": [
     {
       "name": "VIP",
-      "price": { "INR": 449, "USD": 4.99 },
-      "colour": "gold",
+      "price": { "INR": 39, "USD": 0.42, "BD" 52.45 },
+      "colour": "green",
       "tagline": "A perfect first step to support the server.",
       "perks": [
-        "Coloured name in chat",
         "2 extra /home slots",
-        "/fly in the lobby",
-        "VIP role in Discord"
+        "/enderchest command",
+        "Access to /pv 2",
       ],
       "featured": false,
       "badge": ""
     },
     {
-      "name": "VIP+",
-      "price": { "INR": 749, "USD": 7.99 },
-      "colour": "#a855f7",
+      "name": "LEGEND",
+      "price": { "INR": 59, "USD": 0.64, "BD" 79.35 },
+      "colour": "gold",
       "tagline": "More homes, more commands, more fun.",
       "perks": [
-        "Everything in VIP",
+        "Everything in LEGEND",
         "5 extra /home slots",
-        "Access to /workbench and /enderchest",
-        "Priority queue when the server is full",
-        "Monthly cosmetic crate"
+        "Access to /enderchest",
+        "Access to 5 sethome",
+        "Access to /feed",
+        "Access to /pv 5",
       ],
       "featured": false,
       "badge": ""
     },
     {
-      "name": "MVP",
-      "price": { "INR": 899, "USD": 9.99 },
+      "name": "NINJA",
+      "price": { "INR": 89, "USD": 0.96, "BD" 119.70 },
       "colour": "blue",
       "tagline": "Stand out everywhere you go.",
       "perks": [
-        "Everything in VIP+",
-        "Exclusive MVP chat prefix",
-        "Custom join message",
-        "Extra claim blocks",
-        "MVP role in Discord"
+        "Access to /enderchest",
+        "Access to 6 sethome",
+        "Access to /feed",
+        "Access to /pv 7",
+        "Access to /craft",
       ],
       "featured": true,
       "badge": "Best value"
     },
     {
-      "name": "GOD",
-      "price": { "INR": 1799, "USD": 19.99 },
+      "name": "NINJA+",
+      "price": { "INR": 119, "USD": 1.28, "BD" 160.04 },
       "colour": "red",
       "tagline": "The full package for serious players.",
       "perks": [
-        "Everything in MVP",
-        "Unlimited /home slots",
-        "Cosmetic pet and particle trail",
-        "Early access to new features",
-        "Private support channel in Discord"
+        "Access to /enderchest",
+        "Access to 8 sethome",
+        "Access to /feed",
+        "Access to /pv 9",
+        "Access to /anvil",
       ],
       "featured": false,
-      "badge": "Ultimate"
+      "badge": ""
+    },
+    {
+      "name": "GLADIATOR",
+      "price": { "INR": 149, "USD": 1.60, "BD" 200.39 },
+      "colour": "purple",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Access to /enderchest",
+        "Access to 10 sethome",
+        "Access to /feed",
+        "Access to /pv 12",
+        "Access to /anvil",
+        "Access to /heal",
+      ],
+      "featured": false,
+      "badge": ""
+    },
+    {
+      "name": "MARSHAL",
+      "price": { "INR": 189, "USD": 2.04, "BD" 254.19 },
+      "colour": "blue",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Access to /enderchest",
+        "Access to 12 sethome",
+        "Access to /feed",
+        "Access to /pv 15",
+        "Access to /anvil",
+        "Access to /heal",
+        "Access to /fly",
+      ],
+      "featured": false,
+      "badge": ""
+    },
+    {
+      "name": "ZELOCITY",
+      "price": { "INR": 229, "USD": 2.47, "BD" 307.98 },
+      "colour": "gold",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Access to /enderchest",
+        "Access to 15 sethome",
+        "Access to /feed",
+        "Access to /pv 20",
+        "Access to /anvil",
+        "Access to /heal",
+        "Access to /repair",
+      ],
+      "featured": false,
+      "badge": ""
     }
   ]
 }
