@@ -175,7 +175,7 @@
       "perks": [
         "2 extra home slots",
         "enderchest command",
-        "Access to pv 2",
+        "Access to pv 2"
       ],
       "featured": false,
       "badge": ""
@@ -191,7 +191,7 @@
         "Access to enderchest",
         "Access to 5 sethome",
         "Access to feed",
-        "Access to pv 5",
+        "Access to pv 5"
       ],
       "featured": false,
       "badge": ""
@@ -206,7 +206,7 @@
         "Access to 6 sethome",
         "Access to feed",
         "Access to pv 7",
-        "Access to craft",
+        "Access to craft"
       ],
       "featured": true,
       "badge": "Best value"
@@ -221,8 +221,8 @@
         "Access to 8 sethome",
         "Access to feed",
         "Access to pv 9",
-        "Access to anvil",
-      ],
+        "Access to anvil"
+      },
       "featured": false,
       "badge": ""
     },
@@ -237,7 +237,7 @@
         "Access to feed",
         "Access to pv 12",
         "Access to anvil",
-        "Access to heal",
+        "Access to heal"
       ],
       "featured": false,
       "badge": ""
@@ -254,7 +254,7 @@
         "Access to pv 15",
         "Access to anvil",
         "Access to heal",
-        "Access to fly",
+        "Access to fly"
       ],
       "featured": false,
       "badge": ""
@@ -271,7 +271,7 @@
         "Access to pv 20",
         "Access to anvil",
         "Access to heal",
-        "Access to repair items",
+        "Access to repair items"
       ],
       "featured": false,
       "badge": ""
