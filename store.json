@@ -169,7 +169,7 @@
   "ranks": [
     {
       "name": "VIP",
-      "price": { "INR": 39, "USD": 0.42, },
+      "price": { "INR": 39, "USD": 0.42 },
       "colour": "gold",
       "tagline": "A perfect first step to support the server.",
       "perks": [
@@ -182,7 +182,7 @@
     },
     {
       "name": "LEGEND",
-      "price": { "INR": 59, "USD": 0.64, },
+      "price": { "INR": 59, "USD": 0.64 },
       "colour": "gold",
       "tagline": "More homes, more commands, more fun.",
       "perks": [
@@ -198,7 +198,7 @@
     },
     {
       "name": "NINJA",
-      "price": { "INR": 89, "USD": 0.96, },
+      "price": { "INR": 89, "USD": 0.96 },
       "colour": "blue",
       "tagline": "Stand out everywhere you go.",
       "perks": [
@@ -213,7 +213,7 @@
     },
     {
       "name": "NINJA+",
-      "price": { "INR": 119, "USD": 1.28, },
+      "price": { "INR": 119, "USD": 1.28 },
       "colour": "red",
       "tagline": "The full package for serious players.",
       "perks": [
@@ -228,7 +228,7 @@
     },
     {
       "name": "GLADIATOR",
-      "price": { "INR": 149, "USD": 1.60, },
+      "price": { "INR": 149, "USD": 1.60 },
       "colour": "purple",
       "tagline": "The full package for serious players.",
       "perks": [
@@ -244,7 +244,7 @@
     },
     {
       "name": "MARSHAL",
-      "price": { "INR": 189, "USD": 2.04, },
+      "price": { "INR": 189, "USD": 2.04 },
       "colour": "blue",
       "tagline": "The full package for serious players.",
       "perks": [
@@ -261,7 +261,7 @@
     },
     {
       "name": "ZELOCITY",
-      "price": { "INR": 229, "USD": 2.47, },
+      "price": { "INR": 229, "USD": 2.47 },
       "colour": "gold",
       "tagline": "The full package for serious players.",
       "perks": [
