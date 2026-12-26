@@ -166,64 +166,35 @@
 
   "_ranksHelp": "Ranks are text only - no artwork is shown on rank cards or the rank detail page. Copy a rank block { ... } to add another rank and delete a block to remove one. 'colour' can be a name (red, blue, green, teal, gold, ...) or any hex value such as #22c55e. 'price' can be per currency, one plain number in the base currency, or ready-made text like \"$4.99\". 'featured': true makes it the most popular rank. 'orderLink' is optional - leave it empty to use redirect.defaultOrderLink, then your Discord link.",
 
-  "ranks": [
+"ranks": [
     {
       "name": "VIP",
-      "price": { "INR": 449, "USD": 4.99 },
+      "price": { "INR": 39, "USD": 0.42 },
       "colour": "gold",
       "tagline": "A perfect first step to support the server.",
       "perks": [
         "2 extra home slots",
         "enderchest command",
-        "Access to pv 2",
+        "Access to pv 2"
       ],
       "featured": false,
       "badge": ""
     },
     {
-      "name": "VIP+",
-      "price": { "INR": 749, "USD": 7.99 },
-      "colour": "#a855f7",
+      "name": "LEGEND",
+      "price": { "INR": 59, "USD": 0.64 },
+      "colour": "gold",
       "tagline": "More homes, more commands, more fun.",
       "perks": [
-        "Everything in VIP",
-        "5 extra /home slots",
-        "Access to /workbench and /enderchest",
-        "Priority queue when the server is full",
-        "Monthly cosmetic crate"
+        "Everything in LEGEND",
+        "5 extra home slots",
+        "Access to enderchest",
+        "Access to 5 sethome",
+        "Access to feed",
+        "Access to pv 5"
       ],
       "featured": false,
       "badge": ""
-    },
-    {
-      "name": "MVP",
-      "price": { "INR": 899, "USD": 9.99 },
-      "colour": "blue",
-      "tagline": "Stand out everywhere you go.",
-      "perks": [
-        "Everything in VIP+",
-        "Exclusive MVP chat prefix",
-        "Custom join message",
-        "Extra claim blocks",
-        "MVP role in Discord"
-      ],
-      "featured": true,
-      "badge": "Best value"
-    },
-    {
-      "name": "GOD",
-      "price": { "INR": 1799, "USD": 19.99 },
-      "colour": "red",
-      "tagline": "The full package for serious players.",
-      "perks": [
-        "Everything in MVP",
-        "Unlimited /home slots",
-        "Cosmetic pet and particle trail",
-        "Early access to new features",
-        "Private support channel in Discord"
-      ],
-      "featured": false,
-      "badge": "Ultimate"
     }
   ]
 }
