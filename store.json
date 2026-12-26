@@ -210,6 +210,21 @@
       ],
       "featured": true,
       "badge": "Best value"
+    },
+    {
+      "name": "NINJA+",
+      "price": { "INR": 119, "USD": 1.28 },
+      "colour": "red",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Access to enderchest",
+        "Access to 8 sethome",
+        "Access to feed",
+        "Access to pv 9",
+        "Access to anvil"
+      },
+      "featured": false,
+      "badge": ""
     }
   ]
 }
