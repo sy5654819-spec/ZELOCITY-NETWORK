@@ -195,6 +195,21 @@
       ],
       "featured": false,
       "badge": ""
+    },
+    {
+      "name": "NINJA",
+      "price": { "INR": 89, "USD": 0.96 },
+      "colour": "blue",
+      "tagline": "Stand out everywhere you go.",
+      "perks": [
+        "Access to enderchest",
+        "Access to 6 sethome",
+        "Access to feed",
+        "Access to pv 7",
+        "Access to craft"
+      ],
+      "featured": true,
+      "badge": "Best value"
     }
   ]
 }
