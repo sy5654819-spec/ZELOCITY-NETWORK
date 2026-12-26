@@ -241,6 +241,40 @@
       ],
       "featured": false,
       "badge": ""
+    },
+    {
+      "name": "MARSHAL",
+      "price": { "INR": 189, "USD": 2.04 },
+      "colour": "blue",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Access to enderchest",
+        "Access to 12 sethome",
+        "Access to feed",
+        "Access to pv 15",
+        "Access to anvil",
+        "Access to heal",
+        "Access to fly"
+      ],
+      "featured": false,
+      "badge": ""
+    },
+    {
+      "name": "ZELOCITY",
+      "price": { "INR": 229, "USD": 2.47 },
+      "colour": "gold",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Access to enderchest",
+        "Access to 15 sethome",
+        "Access to feed",
+        "Access to pv 20",
+        "Access to anvil",
+        "Access to heal",
+        "Access to repair items"
+      ],
+      "featured": false,
+      "badge": ""
     }
   ]
 }
