@@ -224,7 +224,7 @@
       ],
       "featured": false,
       "badge": "Ultimate"
-    ],
+    },
     {
       "name": "GLADIATOR",
       "price": { "INR": 149, "USD": 1.60 },
