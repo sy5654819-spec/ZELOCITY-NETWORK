@@ -8,6 +8,7 @@
     "options": {
       "INR": { "label": "INR", "symbol": "₹", "decimals": 0, "rate": 1 },
       "USD": { "label": "USD", "symbol": "$", "decimals": 2, "rate": 0.012 }
+      "BD": { "label": "BD", "symbol": "৳", "decimals": 0, "rate": 0.012 }
     }
   },
 
