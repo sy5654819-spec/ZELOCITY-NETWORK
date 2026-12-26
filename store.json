@@ -173,10 +173,9 @@
       "colour": "gold",
       "tagline": "A perfect first step to support the server.",
       "perks": [
-        "Coloured name in chat",
-        "2 extra /home slots",
-        "/fly in the lobby",
-        "VIP role in Discord"
+        "2 extra home slots",
+        "enderchest command",
+        "Access to pv 2",
       ],
       "featured": false,
       "badge": ""
