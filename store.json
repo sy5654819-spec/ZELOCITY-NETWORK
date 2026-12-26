@@ -18,7 +18,7 @@
     "reveal": true
   },
 
-  "redirect": {
+  "redirect": 
     "_help": "Where 'Buy now' / 'Continue to payment' sends players when the item has no orderLink of its own. Leave it empty to use the Discord link from config.json.",
     "defaultOrderLink": ""
   },
@@ -165,116 +165,65 @@
   },
 
   "_ranksHelp": "Ranks are text only - no artwork is shown on rank cards or the rank detail page. Copy a rank block { ... } to add another rank and delete a block to remove one. 'colour' can be a name (red, blue, green, teal, gold, ...) or any hex value such as #22c55e. 'price' can be per currency, one plain number in the base currency, or ready-made text like \"$4.99\". 'featured': true makes it the most popular rank. 'orderLink' is optional - leave it empty to use redirect.defaultOrderLink, then your Discord link.",
-
   "ranks": [
     {
       "name": "VIP",
-      "price": { "INR": 39, "USD": 0.42 },
+      "price": { "INR": 449, "USD": 4.99 },
       "colour": "gold",
       "tagline": "A perfect first step to support the server.",
       "perks": [
-        "2 extra home slots",
-        "enderchest command",
-        "Access to pv 2"
+        "Coloured name in chat",
+        "2 extra /home slots",
+        "/fly in the lobby",
+        "VIP role in Discord"
       ],
       "featured": false,
       "badge": ""
     },
     {
-      "name": "LEGEND",
-      "price": { "INR": 59, "USD": 0.64 },
-      "colour": "gold",
+      "name": "VIP+",
+      "price": { "INR": 749, "USD": 7.99 },
+      "colour": "#a855f7",
       "tagline": "More homes, more commands, more fun.",
       "perks": [
-        "Everything in LEGEND",
-        "5 extra home slots",
-        "Access to enderchest",
-        "Access to 5 sethome",
-        "Access to feed",
-        "Access to pv 5"
+        "Everything in VIP",
+        "5 extra /home slots",
+        "Access to /workbench and /enderchest",
+        "Priority queue when the server is full",
+        "Monthly cosmetic crate"
       ],
       "featured": false,
       "badge": ""
     },
     {
-      "name": "NINJA",
-      "price": { "INR": 89, "USD": 0.96 },
+      "name": "MVP",
+      "price": { "INR": 899, "USD": 9.99 },
       "colour": "blue",
       "tagline": "Stand out everywhere you go.",
       "perks": [
-        "Access to enderchest",
-        "Access to 6 sethome",
-        "Access to feed",
-        "Access to pv 7",
-        "Access to craft"
+        "Everything in VIP+",
+        "Exclusive MVP chat prefix",
+        "Custom join message",
+        "Extra claim blocks",
+        "MVP role in Discord"
       ],
       "featured": true,
       "badge": "Best value"
     },
     {
-      "name": "NINJA+",
-      "price": { "INR": 119, "USD": 1.28 },
+      "name": "GOD",
+      "price": { "INR": 1799, "USD": 19.99 },
       "colour": "red",
       "tagline": "The full package for serious players.",
       "perks": [
-        "Access to enderchest",
-        "Access to 8 sethome",
-        "Access to feed",
-        "Access to pv 9",
-        "Access to anvil"
-      },
-      "featured": false,
-      "badge": ""
-    },
-    {
-      "name": "GLADIATOR",
-      "price": { "INR": 149, "USD": 1.60 },
-      "colour": "red",
-      "tagline": "The full package for serious players.",
-      "perks": [
-        "Access to enderchest",
-        "Access to 10 sethome",
-        "Access to feed",
-        "Access to pv 12",
-        "Access to anvil",
-        "Access to heal"
+        "Everything in MVP",
+        "Unlimited /home slots",
+        "Cosmetic pet and particle trail",
+        "Early access to new features",
+        "Private support channel in Discord"
       ],
       "featured": false,
-      "badge": ""
-    },
-    {
-      "name": "MARSHAL",
-      "price": { "INR": 189, "USD": 2.04 },
-      "colour": "blue",
-      "tagline": "The full package for serious players.",
-      "perks": [
-        "Access to enderchest",
-        "Access to 12 sethome",
-        "Access to feed",
-        "Access to pv 15",
-        "Access to anvil",
-        "Access to heal",
-        "Access to fly"
-      ],
-      "featured": false,
-      "badge": ""
-    },
-    {
-      "name": "ZELOCITY",
-      "price": { "INR": 229, "USD": 2.47 },
-      "colour": "gold",
-      "tagline": "The full package for serious players.",
-      "perks": [
-        "Access to enderchest",
-        "Access to 15 sethome",
-        "Access to feed",
-        "Access to pv 20",
-        "Access to anvil",
-        "Access to heal",
-        "Access to repair items"
-      ],
-      "featured": false,
-      "badge": ""
+      "badge": "Ultimate"
     }
   ]
 }
