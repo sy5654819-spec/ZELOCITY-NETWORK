@@ -227,16 +227,15 @@
     },
     {
       "name": "GLADIATOR",
-      "price": { "INR": 149, "USD": 1.60 },
-      "colour": "black",
-      "tagline": "The for serious players.",
+      "price": { "INR": 1799, "USD": 19.99 },
+      "colour": "red",
+      "tagline": "The full package for serious players.",
       "perks": [
-        "Access to enderchest",
-        "Access to 10 sethome",
-        "Access to feed",
-        "Access to pv 12",
-        "Access to anvil",
-        "Access to heal"
+        "Everything in MVP",
+        "Unlimited /home slots",
+        "Cosmetic pet and particle trail",
+        "Early access to new features",
+        "Private support channel in Discord"
       ],
       "featured": false,
       "badge": "Ultimate"
